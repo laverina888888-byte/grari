@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Шлях до мрії</title>
+<style>
+:root{--bg:#fbf7f2;--card:#fff;--text:#1f2937;--muted:#5b6472;--line:#e7ded3;--accent:#0f766e;--on:#fff;--soft:#e6f4f1;--warm:#fff3dc;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16181c;--card:#1f2228;--text:#f1f2f4;--muted:#a8afba;--line:#343944;--accent:#2dd4bf;--on:#04201c;--soft:#173331;--warm:#3a3020}}
+:root[data-theme="dark"]{--bg:#16181c;--card:#1f2228;--text:#f1f2f4;--muted:#a8afba;--line:#343944;--accent:#2dd4bf;--on:#04201c;--soft:#173331;--warm:#3a3020}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg)}
+html.adv{background:#f1f5f9}
+body{color:var(--text);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Arial,sans-serif;-webkit-text-size-adjust:100%}
+.app{max-width:520px;margin:0 auto;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+#head{position:sticky;top:0;z-index:5;background:var(--bg);padding:calc(12px + env(safe-area-inset-top,0px)) 18px 10px}
+#main{flex:1;padding:8px 18px 20px}
+#foot{position:sticky;bottom:0;background:var(--bg);padding:12px 18px calc(14px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line)}
+h1{font-size:26px;line-height:1.25;margin:6px 0 10px}
+h2{font-size:21px;line-height:1.3;margin:6px 0 8px}
+p{margin:0 0 12px}
+.muted{color:var(--muted);font-size:15px}
+.brand{font-weight:800;font-size:17px}
+.row{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-weight:700}
+.bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .4s}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;padding:12px 18px;border:2px solid var(--accent);border-radius:16px;background:var(--accent);color:var(--on);font-family:inherit;font-size:17px;font-weight:700;text-align:center;text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn:disabled{opacity:.45;cursor:default}
+.btn+.btn{margin-top:10px}
+.opt{display:block;width:100%;min-height:60px;margin:0 0 12px;padding:16px;text-align:left;font-family:inherit;font-size:17px;color:var(--text);background:var(--card);border:2px solid var(--line);border-radius:18px;cursor:pointer}
+.opt small{display:block;margin-top:2px;font-size:15px;color:var(--muted)}
+.opt.sel{border-color:var(--accent);background:var(--soft)}
+.opt.dim{opacity:.55}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:12px}
+.card.warm{background:var(--warm);border-color:transparent}
+.card p:last-child{margin-bottom:0}
+ol.pts{margin:0 0 16px;padding:0;list-style:none}
+ol.pts li{display:flex;gap:12px;align-items:flex-start;margin-bottom:10px}
+ol.pts b{flex:0 0 32px;height:32px;border-radius:50%;background:var(--soft);color:var(--accent);display:flex;align-items:center;justify-content:center}
+.link{background:none;border:0;padding:8px 0;min-height:44px;color:var(--accent);font-family:inherit;font-size:16px;font-weight:700;cursor:pointer}
+#res{scroll-margin-bottom:110px;min-height:8px}
+#main{padding-bottom:28px}
+.fade{animation:f .3s ease}
+@keyframes f{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="simple">
+<div class="app">
+  <div id="head"></div>
+  <div id="main"></div>
+  <div id="foot"></div>
+</div>
+</div>
+<div id="advanced" style="display:none;">
+<div id="cf-dream-widget" class="cf-dw">
+  <style>
+    #cf-dream-widget {
+      --cf-bg: #f8fafc;
+      --cf-card: #ffffff;
+      --cf-text: #0f172a;
+      --cf-muted: #475569;
+      --cf-border: #cbd5e1;
+      --cf-primary: #2563eb;
+      --cf-primary-hover: #1d4ed8;
+      --cf-radius: 18px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      font-size: 16px;
+      color: var(--cf-text);
+      background: var(--cf-bg);
+      border: 1px solid var(--cf-border);
+      border-radius: 22px;
+      padding: 24px;
+      max-width: 760px;
+      width: 100%;
+      margin: 12px auto;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+      box-sizing: border-box;
+      line-height: 1.55;
+      text-align: left;
+    }
+    html { -webkit-text-size-adjust: 100%; }
+    body.adv { padding: 12px; background: #f1f5f9; }
+    #cf-dream-widget *, #cf-dream-widget *::before, #cf-dream-widget *::after { box-sizing: border-box; }
+    #cf-dream-widget button { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+    #cf-dream-widget h3, #cf-dream-widget h4, #cf-dream-widget p { font-family: inherit; text-transform: none; letter-spacing: normal; }
+    #cf-dream-widget button { font-family: inherit; text-transform: none; letter-spacing: normal; margin: 0; box-shadow: none; text-shadow: none; line-height: 1.45; }
+    #cf-dream-widget .cf-dw-header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; padding-bottom: 16px; border-bottom: 1px solid var(--cf-border); }
+    #cf-dream-widget .cf-dw-title { font-size: 23px; font-weight: 800; margin: 0; padding: 0; color: var(--cf-text); line-height: 1.25; }
+    #cf-dream-widget .cf-dw-subtitle { font-size: 15px; color: var(--cf-muted); margin: 6px 0 0; padding: 0; }
+    #cf-dream-widget .cf-dw-badge { background: #dbeafe; color: #1e40af; font-weight: 700; font-size: 14px; padding: 7px 14px; border-radius: 999px; white-space: nowrap; }
+    #cf-dream-widget .cf-dw-intro-note { background: #eff6ff; border: 1px solid #bfdbfe; color: #1e3a8a; border-radius: 14px; padding: 12px 16px; font-size: 15px; margin-bottom: 16px; }
+    #cf-dream-widget .cf-dw-section-title { font-size: 17px; font-weight: 800; margin: 18px 0 10px; color: var(--cf-text); }
+    #cf-dream-widget .cf-dw-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+    #cf-dream-widget .cf-dw-option { background: var(--cf-card); border: 2px solid var(--cf-border); border-radius: var(--cf-radius); padding: 16px; cursor: pointer; transition: all 0.2s ease; text-align: left; width: 100%; min-height: 76px; }
+    #cf-dream-widget .cf-dw-option:hover { border-color: #93c5fd; transform: translateY(-2px); }
+    #cf-dream-widget .cf-dw-option.active { border-color: var(--cf-primary); background: #eff6ff; }
+    #cf-dream-widget .cf-dw-option-title { font-weight: 700; font-size: 16px; margin-bottom: 6px; display: block; color: var(--cf-text); }
+    #cf-dream-widget .cf-dw-option-meta { font-size: 14px; color: var(--cf-muted); display: block; }
+    #cf-dream-widget .cf-dw-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: var(--cf-primary); color: #ffffff; border: none; border-radius: 14px; padding: 15px 22px; font-size: 16px; font-weight: 700; cursor: pointer; transition: background 0.2s ease; width: 100%; margin-top: 18px; text-decoration: none; text-align: center; min-height: 52px; }
+    #cf-dream-widget .cf-dw-btn:hover:not(:disabled) { background: var(--cf-primary-hover); color: #ffffff; }
+    #cf-dream-widget .cf-dw-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    #cf-dream-widget .cf-dw-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 16px; }
+    #cf-dream-widget .cf-dw-stat-box { background: var(--cf-card); border: 1px solid var(--cf-border); border-radius: 14px; padding: 12px 14px; }
+    #cf-dream-widget .cf-dw-stat-label { font-size: 13px; color: var(--cf-muted); display: block; margin-bottom: 4px; }
+    #cf-dream-widget .cf-dw-stat-val { font-size: 18px; font-weight: 800; color: var(--cf-text); }
+    #cf-dream-widget .cf-dw-progress-wrap { background: var(--cf-card); border: 1px solid var(--cf-border); border-radius: 16px; padding: 14px 16px; margin-bottom: 18px; }
+    #cf-dream-widget .cf-dw-progress-head { display: flex; justify-content: space-between; font-size: 15px; font-weight: 700; margin-bottom: 8px; gap: 8px; color: var(--cf-text); }
+    #cf-dream-widget .cf-dw-bar { height: 14px; background: #e2e8f0; border-radius: 999px; overflow: hidden; }
+    #cf-dream-widget .cf-dw-bar-fill { height: 100%; background: linear-gradient(90deg, #2563eb, #10b981); width: 0%; transition: width 0.5s ease; }
+    #cf-dream-widget .cf-dw-dice-zone { background: var(--cf-card); border: 1px solid var(--cf-border); border-radius: var(--cf-radius); padding: 20px; text-align: center; }
+    #cf-dream-widget .cf-dw-dice { width: 70px; height: 70px; margin: 0 auto 12px; background: #eff6ff; border: 2px solid var(--cf-primary); border-radius: 18px; display: flex; align-items: center; justify-content: center; font-size: 30px; font-weight: 900; color: var(--cf-primary); }
+    #cf-dream-widget .cf-dw-dice.rolling { animation: cfDwSpin 0.4s ease; }
+    @keyframes cfDwSpin { 0% { transform: rotate(0deg) scale(1); } 50% { transform: rotate(180deg) scale(1.12); } 100% { transform: rotate(360deg) scale(1); } }
+    #cf-dream-widget .cf-dw-event-card { text-align: left; background: #f8fafc; border: 1px solid var(--cf-border); border-radius: 16px; padding: 18px; margin-top: 16px; }
+    #cf-dream-widget .cf-dw-tag { display: inline-block; font-size: 13px; font-weight: 700; padding: 5px 12px; border-radius: 999px; margin-bottom: 10px; }
+    #cf-dream-widget .cf-dw-tag-1 { background: #dcfce7; color: #166534; }
+    #cf-dream-widget .cf-dw-tag-2 { background: #fee2e2; color: #991b1b; }
+    #cf-dream-widget .cf-dw-tag-3 { background: #fef3c7; color: #92400e; }
+    #cf-dream-widget .cf-dw-tag-4 { background: #dbeafe; color: #1e40af; }
+    #cf-dream-widget .cf-dw-tag-5 { background: #f3e8ff; color: #6b21a8; }
+    #cf-dream-widget .cf-dw-tag-6 { background: #ffedd5; color: #9a3412; }
+    #cf-dream-widget .cf-dw-choices { display: flex; flex-direction: column; gap: 12px; margin-top: 14px; }
+    #cf-dream-widget .cf-dw-choice-btn { background: #ffffff; border: 2px solid #cbd5e1; border-radius: 14px; padding: 14px 16px; text-align: left; font-size: 15px; font-weight: 600; color: var(--cf-text); cursor: pointer; transition: all 0.15s ease; width: 100%; min-height: 52px; }
+    #cf-dream-widget .cf-dw-choice-btn:hover:not(:disabled) { border-color: var(--cf-primary); background: #eff6ff; color: var(--cf-text); }
+    #cf-dream-widget .cf-dw-choice-btn:disabled { opacity: 0.55; cursor: not-allowed; background: #f1f5f9; }
+    #cf-dream-widget .cf-dw-feedback { margin-top: 14px; padding: 14px 16px; border-radius: 14px; background: #ecfdf5; border: 1px solid #6ee7b7; font-size: 15px; color: #065f46; text-align: left; }
+    #cf-dream-widget .cf-dw-log { margin-top: 16px; font-size: 14px; color: var(--cf-muted); text-align: left; }
+    #cf-dream-widget .cf-dw-log-item { padding: 8px 0; border-bottom: 1px dashed var(--cf-border); }
+    #cf-dream-widget .cf-dw-summary-box { background: var(--cf-card); border: 1px solid var(--cf-border); border-radius: var(--cf-radius); padding: 20px; }
+    #cf-dream-widget .cf-dw-cta { margin-top: 16px; padding: 16px; background: #eff6ff; border-radius: 14px; font-size: 15px; color: #1e3a8a; }
+    @media (max-width: 600px) {
+      body.adv { padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) 0 env(safe-area-inset-left, 0px); background: #f8fafc; }
+      #cf-dream-widget { padding: 16px 16px calc(28px + env(safe-area-inset-bottom, 0px)); border-radius: 0; border: none; box-shadow: none; margin: 0; max-width: none; min-height: 100vh; min-height: 100dvh; }
+      #cf-dream-widget .cf-dw-grid { grid-template-columns: 1fr; }
+      #cf-dream-widget .cf-dw-stats { grid-template-columns: 1fr 1fr; gap: 8px; }
+      #cf-dream-widget .cf-dw-title { font-size: 20px; }
+      #cf-dream-widget .cf-dw-dice-zone { padding: 14px; }
+      #cf-dream-widget .cf-dw-event-card { padding: 14px; }
+    }
+  </style>
+  <button type="button" data-a="simple" style="background:none;border:none;color:#2563eb;font-weight:700;font-size:15px;cursor:pointer;padding:6px 0 10px;min-height:44px;">← До простої гри</button>
+  <div class="cf-dw-header">
+    <div>
+      <h3 class="cf-dw-title">Шлях до мрії: 4 легкі кроки</h3>
+      <p class="cf-dw-subtitle">Простий інтерактив про те, як щоденні рішення наближають до великої цілі</p>
+    </div>
+    <span class="cf-dw-badge" id="cf-step-badge">Старт</span>
+  </div>
+  <div id="cf-screen-setup">
+    <div class="cf-dw-intro-note">
+      <strong>Досвід гри не потрібен:</strong> просто оберіть мрію та зручний старт, а далі зробіть 4 кроки і подивіться, як складається маршрут.
+    </div>
+    <div id="cf-step-dream"><div class="cf-dw-section-title">1. Яка мрія зараз відгукується найбільше?</div>
+    <div class="cf-dw-grid" id="cf-dreams-list"></div></div>
+    <div id="cf-step-role" style="display:none;"><button type="button" id="cf-back-btn" style="background:none;border:none;color:#2563eb;font-weight:700;font-size:15px;cursor:pointer;padding:8px 0;min-height:44px;">← Обрати іншу мрію</button><div id="cf-chosen-dream" style="font-size:15px;color:#475569;margin-bottom:4px;"></div><div class="cf-dw-section-title">2. З якого старту почнемо?</div>
+    <div class="cf-dw-grid" id="cf-roles-list"></div>
+    <button type="button" class="cf-dw-btn" id="cf-start-btn" disabled>Почати маршрут (4 кроки)</button></div>
+  </div>
+  <div id="cf-screen-play" style="display:none;">
+    <div class="cf-dw-stats">
+      <div class="cf-dw-stat-box"><span class="cf-dw-stat-label">Гроші на руках</span><span class="cf-dw-stat-val" id="cf-cash">$0</span></div>
+      <div class="cf-dw-stat-box"><span class="cf-dw-stat-label">Моя зарплата</span><span class="cf-dw-stat-val" id="cf-salary">$0</span></div>
+      <div class="cf-dw-stat-box"><span class="cf-dw-stat-label">Мої витрати</span><span class="cf-dw-stat-val" id="cf-expenses">$0</span></div>
+      <div class="cf-dw-stat-box"><span class="cf-dw-stat-label">Пасивний дохід</span><span class="cf-dw-stat-val" id="cf-assets-count">$0</span></div>
+    </div>
+    <div id="cf-payday-note" style="font-size:14px;color:#334155;background:#fff;border:1px solid #cbd5e1;border-radius:14px;padding:10px 14px;margin-bottom:16px;"></div>
+    <div class="cf-dw-progress-wrap">
+      <div class="cf-dw-progress-head"><span id="cf-dream-label">Мрія</span><span id="cf-progress-pct">0%</span></div>
+      <div class="cf-dw-bar"><div class="cf-dw-bar-fill" id="cf-progress-fill"></div></div>
+      <div id="cf-dream-hint" style="font-size:13px;color:#475569;margin-top:8px;"></div>
+    </div>
+    <div class="cf-dw-dice-zone">
+      <div class="cf-dw-dice" id="cf-dice-box">🎲</div>
+      <div id="cf-dice-hint" style="font-size:15px;color:#475569;">Натисніть велику кнопку нижче, щоб відкрити подію кроку</div>
+      <button type="button" class="cf-dw-btn" id="cf-roll-btn">Зробити крок</button>
+      <div id="cf-event-container"></div>
+    </div>
+    <div class="cf-dw-log" id="cf-log"></div>
+  </div>
+  <div id="cf-screen-result" style="display:none;">
+    <div class="cf-dw-summary-box">
+      <h4 style="margin:0 0 8px;font-size:20px;" id="cf-res-title">Ваш підсумок</h4>
+      <p style="margin:0 0 14px;color:#475569;font-size:15px;" id="cf-res-desc"></p>
+      <div class="cf-dw-progress-wrap">
+        <div class="cf-dw-progress-head"><span id="cf-res-dream">Шлях до мрії</span><span id="cf-res-pct">0%</span></div>
+        <div class="cf-dw-bar"><div class="cf-dw-bar-fill" id="cf-res-fill"></div></div>
+      </div>
+      <div id="cf-res-insights" style="font-size:15px;display:flex;flex-direction:column;gap:8px;"></div>
+      <button type="button" class="cf-dw-btn" id="cf-restart-btn">Пройти ще раз і спробувати інший вибір</button>
+    </div>
+  </div>
+  <script>
+    (function() {
+      var CONFIG = {
+        ctaText: 'Підписатися на Instagram',
+        ctaUrl: ''
+      };
+      var root = document.getElementById('cf-dream-widget');
+      if (!root || root.getAttribute('data-cf-init') === '1') return;
+      root.setAttribute('data-cf-init', '1');
+      function $(sel) { return root.querySelector(sel); }
+      var DREAMS = [
+        { id: 'regatta', title: '⛵ Відпочинок біля моря', cost: 125000, mult: 1.15, desc: 'Час для себе, спокій і відновлення сил' },
+        { id: 'world', title: '🌍 Велика подорож світом', cost: 200000, mult: 1.0, desc: 'Спокійний маршрут до великої мрії' },
+        { id: 'temple', title: '🏛️ Власний простір або проєкт для людей', cost: 150000, mult: 1.08, desc: 'Надійний рух до значущої справи' },
+        { id: 'home', title: '🏡 Власний дім або квартира', cost: 180000, mult: 1.05, desc: 'Стабільна опора і своє місце' }
+      ];
+      var ROLES = [
+        { id: 'cfo', title: '💼 Керівник / проєктна робота', salary: 4500, savings: 600, flow: 2200, childCost: 400, desc: 'Більше можливостей, але й більше задач' },
+        { id: 'teacher', title: '📚 Викладач / спеціаліст', salary: 2200, savings: 500, flow: 1200, childCost: 200, desc: 'Рівний спокійний ритм і помірні витрати' },
+        { id: 'journalist', title: '✍️ Фриланс / творча справа', salary: 3800, savings: 800, flow: 2600, childCost: 250, desc: 'Гнучкий графік і більше вільних ресурсів' },
+        { id: 'doctor', title: '🩺 Лікар / медичний фахівець', salary: 3000, savings: 600, flow: 1700, childCost: 300, desc: 'Стабільна робота і відповідальний графік' }
+      ];
+      var CHANCES = [
+        { title: 'Маленька квартира-студія для оренди', text: 'Вам пропонують невелику студію, яку легко здавати: потрібно вкласти $1 500, а потім щокроку приходитиме +$250 пасивного доходу.', assetType: 'apt3', downPayment: 1500, cashflowGain: 250 },
+        { title: 'Маленька кав’ярня-кіоск біля вокзалу', text: 'Кіоск уже працює, лишилося його викупити: всього $500 старту і +$120 щокроку пасивного доходу.', assetType: 'apt3', downPayment: 500, cashflowGain: 120 },
+        { title: 'Онлайн-курс, який продається сам', text: 'Ви можете викупити готовий онлайн-курс: $800 на старті — і +$150 щокроку пасивного доходу від продажів.', assetType: 'apt3', downPayment: 800, cashflowGain: 150 }
+      ];
+      var DOODADS = [
+        { title: '☕ Кава з тістечком і подруга, яка вже чекає в кафе', cost: 180, text: 'Тепле місце, смачні десерти й душевна розмова. Так приємно, що можна й не помітити, як витратилися гроші.' },
+        { title: '🥂 Вечір у кращому ресторані міста', cost: 250, text: 'Друзі кличуть відсвяткувати: жива музика, коктейлі та гарний вечір. Така спокуса, що ви вже майже сказали «так».' },
+        { title: '💅 Салон краси: масаж, манікюр і день для себе', cost: 300, text: 'Ви ж заслужили трохи розкоші. Один день — і ви сяєте, а настрій на висоті.' },
+        { title: '👜 Та сама сумочка зі знижкою «лише сьогодні»', cost: 400, text: 'Вона так гарно виглядає у вітрині, а знижка діє лише сьогодні. Ну як тут встояти?' }
+      ];
+      var state = { dream: null, role: null, turn: 0, maxTurns: 4, cash: 0, flow: 0, progress: 10, assets: [], charityBoost: false, openedWindows: 0, missedWindows: 0, children: 0, history: [] };
+      var elDreams = $('#cf-dreams-list');
+      var elRoles = $('#cf-roles-list');
+      var btnStart = $('#cf-start-btn');
+      function money(n) { return '$' + Number(n).toLocaleString('uk-UA'); }
+      function renderSetup() {
+        elDreams.innerHTML = DREAMS.map(function(d) {
+          return '<button type="button" class="cf-dw-option ' + (state.dream && state.dream.id === d.id ? 'active' : '') + '" data-dream="' + d.id + '">' +
+            '<span class="cf-dw-option-title">' + d.title + '</span>' +
+            '<span class="cf-dw-option-meta">' + d.desc + '</span></button>';
+        }).join('');
+        elRoles.innerHTML = ROLES.map(function(r) {
+          return '<button type="button" class="cf-dw-option ' + (state.role && state.role.id === r.id ? 'active' : '') + '" data-role="' + r.id + '">' +
+            '<span class="cf-dw-option-title">' + r.title + '</span>' +
+            '<span class="cf-dw-option-meta">' + r.desc + '</span></button>';
+        }).join('');
+        elDreams.querySelectorAll('[data-dream]').forEach(function(el) {
+          el.onclick = function() { state.dream = DREAMS.filter(function(x) { return x.id === el.getAttribute('data-dream'); })[0]; renderSetup(); goToRoleStep(); };
+        });
+        elRoles.querySelectorAll('[data-role]').forEach(function(el) {
+          el.onclick = function() { state.role = ROLES.filter(function(x) { return x.id === el.getAttribute('data-role'); })[0]; renderSetup(); };
+        });
+        btnStart.disabled = !(state.dream && state.role);
+      }
+      function shuffle(a) {
+        for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+        return a;
+      }
+      function buildDeck() {
+        var extra = [3, 6, 5][Math.floor(Math.random() * 3)];
+        var d = shuffle([1, 2, 4, extra]);
+        if (extra === 5 && d.indexOf(5) < d.indexOf(1)) { var a = d.indexOf(5), b = d.indexOf(1); d[a] = 1; d[b] = 5; }
+        return d;
+      }
+      function expensesNow() { return state.role.salary - state.role.flow + state.children * state.role.childCost; }
+      function passiveNow() { return Math.max(0, state.flow - state.baseFlow + state.children * state.role.childCost); }
+      function coveragePct() { if (passiveNow() > expensesNow()) return 100; return Math.min(99, Math.round(passiveNow() / expensesNow() * 100)); }
+      function plural(n, one, few, many) {
+        var m10 = n % 10, m100 = n % 100;
+        if (m10 === 1 && m100 !== 11) return one;
+        if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return few;
+        return many;
+      }
+      var lastRun = null;
+      function personalLines() {
+        var st = state.stats, L = [], extra = [];
+        if (st.deals > 0) L.push('Ви уклали малу угоду і створили пасивний дохід — саме це веде на велике коло.');
+        else L.push('Ви не вклалися в жодну малу угоду, тому пасивного доходу немає. Саме він веде на велике коло.');
+        if (st.missed > 0) extra.push('Ви не попросили зарплату, чекаючи, що її видадуть самі. Це дуже типова звичка.');
+        else if (st.asked > 0) extra.push('Ви не забули попросити зарплату — своє треба вміти просити.');
+        if (st.spent > 0) extra.push('Ви потринькали ' + st.spent + ' ' + plural(st.spent, 'раз', 'рази', 'разів') + ': гроші пішли, а пасивного доходу не додалося.');
+        else if (st.held > 0) extra.push('Ви втрималися від тринькання і зберегли гроші для головної цілі.');
+        if (st.sold > 0) extra.push('Ви продали угоду і зафіксували прибуток: гроші на руках зросли, але пасивний дохід зменшився.');
+        if (st.charity > 0) extra.push('Ви зробили благодійний внесок — і отримали додатковий крок.');
+        if (state.children > 0) extra.push('У вас народилася дитина: це радість і додаткові витрати.');
+        return L.concat(extra).slice(0, 3);
+      }
+      function goToRoleStep() {
+        $('#cf-step-dream').style.display = 'none';
+        $('#cf-step-role').style.display = 'block';
+        $('#cf-chosen-dream').textContent = 'Ваша мрія: ' + state.dream.title;
+        window.scrollTo(0, 0);
+      }
+      function showDreamStep() {
+        $('#cf-step-role').style.display = 'none';
+        $('#cf-step-dream').style.display = 'block';
+        window.scrollTo(0, 0);
+      }
+      $('#cf-back-btn').onclick = showDreamStep;
+      function addProgress(rawPts) {
+        var boost = state.charityBoost && rawPts > 0 ? 1.5 : 1;
+        if (state.charityBoost && rawPts > 0) state.charityBoost = false;
+        var delta = Math.round(rawPts * state.dream.mult * boost);
+        state.progress = Math.max(0, Math.min(100, state.progress + delta));
+        return delta;
+      }
+      function updateHUD() {
+        $('#cf-step-badge').textContent = 'Крок ' + state.turn + ' із ' + state.maxTurns;
+        $('#cf-cash').textContent = money(state.cash);
+        $('#cf-salary').textContent = money(state.role.salary);
+        $('#cf-expenses').textContent = money(expensesNow());
+        $('#cf-payday-note').innerHTML = 'Коли випадає подія «Зарплата», ви отримуєте: ' + payoutText();
+        $('#cf-assets-count').textContent = money(Math.max(0, state.flow - state.baseFlow + state.children * state.role.childCost));
+        $('#cf-dream-label').textContent = 'Шлях до великого кола';
+        $('#cf-dream-hint').textContent = 'На велике коло потрапляють, коли пасивний дохід більший за витрати (' + money(expensesNow()) + ') хоча б на $1. Тільки там можна реалізувати мрію: ' + state.dream.title;
+        $('#cf-progress-pct').textContent = coveragePct() + '%';
+        $('#cf-progress-fill').style.width = coveragePct() + '%';
+      }
+      function logAction(text) {
+        state.history.push(text);
+        $('#cf-log').innerHTML = state.history.map(function(item, idx) {
+          return '<div class="cf-dw-log-item"><strong>Крок ' + (idx + 1) + ':</strong> ' + item + '</div>';
+        }).join('');
+      }
+      function payoutText() {
+        var pas = passiveNow();
+        var t = 'зарплата ' + money(state.role.salary);
+        if (pas > 0) t += ' + пасивний дохід ' + money(pas);
+        t += ' − витрати ' + money(expensesNow());
+        return t + ' = <strong>' + money(state.flow) + '</strong>';
+      }
+      function moneyNote() {
+        var parts = [];
+        if (state.cash !== state.cashBefore) {
+          var d = state.cash - state.cashBefore;
+          parts.push('Гроші на руках: було ' + money(state.cashBefore) + ', стало <strong>' + money(state.cash) + '</strong> (' + (d > 0 ? '+' : '−') + money(Math.abs(d)) + ')');
+        } else {
+          parts.push('Гроші на руках: ' + money(state.cash) + ' (без змін)');
+        }
+        if (state.flow !== state.flowBefore) {
+          parts.push('Ваша зарплата не змінилась, але тепер на кроці «Зарплата» ви отримуватимете <strong>' + money(state.flow) + '</strong> (було ' + money(state.flowBefore) + ')');
+          var pNow = state.flow - state.baseFlow + state.children * state.role.childCost;
+          if (pNow > 0) parts.push('Пасивний дохід зараз: <strong>' + money(pNow) + '</strong>');
+        }
+        return '<div style="margin-top:8px;padding-top:8px;border-top:1px dashed #6ee7b7;">' + parts.join('<br>') + '</div>';
+      }
+      function cleanPct(t) {
+        return String(t).replace(/\s*\([+\-\u2212]?\d+%\)/g, '').replace(/\(([+\-\u2212]?\d+)%, /g, '(');
+      }
+      function finishTurn(feedbackText, logText) {
+        feedbackText = cleanPct(feedbackText);
+        logText = cleanPct(logText);
+        logAction(logText);
+        updateHUD();
+        var container = $('#cf-event-container');
+        var isLast = state.turn >= state.maxTurns;
+        container.querySelectorAll('.cf-dw-choice-btn').forEach(function(b) { b.disabled = true; });
+        container.insertAdjacentHTML('beforeend',
+          '<div class="cf-dw-feedback">' + feedbackText + moneyNote() + '</div>' +
+          '<button type="button" class="cf-dw-btn" id="cf-next-step-btn">' + (isLast ? 'Подивитися теплий підсумок' : 'Наступний крок') + '</button>');
+        $('#cf-next-step-btn').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        $('#cf-next-step-btn').onclick = function() {
+          if (isLast) {
+            showResult();
+          } else {
+            container.innerHTML = '';
+            $('#cf-dice-box').textContent = '🎲';
+            $('#cf-dice-hint').textContent = 'Натисніть кнопку, щоб відкрити наступний крок';
+            $('#cf-roll-btn').style.display = 'inline-flex';
+          }
+        };
+      }
+      var lastDealIdx = -1;
+      function handleFace(face) {
+        var container = $('#cf-event-container');
+        if (face === 1) {
+          var di;
+          do { di = Math.floor(Math.random() * CHANCES.length); } while (di === lastDealIdx && CHANCES.length > 1);
+          lastDealIdx = di;
+          var card = CHANCES[di];
+          var canAfford = state.cash >= card.downPayment;
+          container.innerHTML =
+            '<div class="cf-dw-event-card">' +
+              '<span class="cf-dw-tag cf-dw-tag-1">1 · Мала угода</span>' +
+              '<div style="font-weight:700;font-size:17px;margin-bottom:6px;">' + card.title + '</div>' +
+              '<div style="font-size:15px;color:#334155;">' + card.text + (canAfford ? '' : '<br><br><em>Грошей на руках не вистачає: у вас ' + money(state.cash) + ', а потрібно ' + money(card.downPayment) + '. Можна взяти кошти в борг, але за позику доведеться платити відсотки: 10% за крок.</em>') + '</div>' +
+              '<div class="cf-dw-choices">' +
+                (canAfford ? '<button type="button" class="cf-dw-choice-btn" id="c-buy">✅ Спробувати і вкластися (-$' + card.downPayment + ')</button>' : '') +
+                (!canAfford ? '<button type="button" class="cf-dw-choice-btn" id="c-loan">💡 Взяти кошти в борг під 10% за крок і укласти угоду</button>' : '') +
+                '<button type="button" class="cf-dw-choice-btn" id="c-partner">🤝 Передати ідею знайомому за винагороду (+$500 одразу)</button>' +
+                '<button type="button" class="cf-dw-choice-btn" id="c-skip">⏭️ Пропустити і зберегти спокій</button>' +
+              '</div>' +
+            '</div>';
+          if (canAfford) {
+            $('#c-buy').onclick = function() { state.stats.deals++;
+              state.cash -= card.downPayment;
+              state.assetGains.push(card.cashflowGain);
+              state.flow += card.cashflowGain;
+              state.assets.push(card.assetType);
+              state.openedWindows++;
+              var pts = addProgress(18);
+              finishTurn('Сміливий і продуманий крок: ви уклали угоду і створили пасивний дохід.', 'Уклали угоду «' + card.title + '» (+' + pts + '%).');
+            };
+          } else {
+            $('#c-loan').onclick = function() { state.stats.deals++;
+              var loanCost = Math.round(card.downPayment * 0.1);
+              state.assetGains.push(card.cashflowGain - loanCost);
+              state.flow += (card.cashflowGain - loanCost);
+              state.assets.push(card.assetType);
+              state.openedWindows++;
+              var pts = addProgress(14);
+              finishTurn('Ви не зупинилися через брак готівки, але варто пам’ятати про ціну позики.', 'Уклали угоду через позику (+' + pts + '%).');
+            };
+          }
+          $('#c-partner').onclick = function() { state.stats.dealSkipped++;
+            state.cash += 500;
+            state.openedWindows++;
+            var pts = addProgress(10);
+            finishTurn('Гнучке рішення: ви отримали +$500 без зайвого навантаження (+' + pts + '%).', 'Передали ідею за винагороду (+' + pts + '%).');
+          };
+          $('#c-skip').onclick = function() { state.stats.dealSkipped++;
+            state.missedWindows++;
+            finishTurn('Іноді пауза — це теж вибір, хоча можливість пройшла повз (0%).', 'Пропустили угоду «' + card.title + '» (0%).');
+          };
+        }
+        if (face === 2) {
+          var item = DOODADS[Math.floor(Math.random() * DOODADS.length)];
+          container.innerHTML =
+            '<div class="cf-dw-event-card">' +
+              '<span class="cf-dw-tag cf-dw-tag-2">2 · Тринькання грошей</span>' +
+              '<div style="font-weight:700;font-size:17px;margin-bottom:6px;">' + item.title + ' — $' + item.cost + '</div>' +
+              '<div style="font-size:15px;color:#334155;">' + item.text + '<br><br><em>Тут ви самі обираєте: потринькати чи залишити гроші на головну ціль.</em></div>' +
+              '<div class="cf-dw-choices">' +
+                '<button type="button" class="cf-dw-choice-btn" id="d-spend">🛍️ Потринькати (-$' + item.cost + ')</button>' +
+                '<button type="button" class="cf-dw-choice-btn" id="d-hold">🎯 Залишити гроші на головну ціль</button>' +
+              '</div>' +
+            '</div>';
+          $('#d-spend').onclick = function() { state.stats.spent++;
+            state.cash = Math.max(0, state.cash - item.cost);
+            var pts = addProgress(-5);
+            finishTurn('Було приємно, настрій чудовий, але гроші пішли, а до великого кола ви не наблизилися (' + pts + '%).', 'Витратили $' + item.cost + ' на «' + item.title + '» (' + pts + '%).');
+          };
+          $('#d-hold').onclick = function() { state.stats.held++;
+            var pts = addProgress(6);
+            finishTurn('Ви зберегли фокус на головному — маршрут став трохи впевненішим (+' + pts + '%).', 'Зберегли фокус на цілі (+' + pts + '%).');
+          };
+        }
+        if (face === 3) {
+          var donation = Math.max(150, Math.round(state.role.salary * 0.08));
+          container.innerHTML =
+            '<div class="cf-dw-event-card">' +
+              '<span class="cf-dw-tag cf-dw-tag-3">3 · Благодійність</span>' +
+              '<div style="font-weight:700;font-size:17px;margin-bottom:6px;">Зробити благодійний внесок ($' + donation + ')</div>' +
+              '<div style="font-size:15px;color:#334155;">Коли ми займаємося благодійністю, повертається енергія, а разом з нею — додатковий крок на шляху до великого кола: замість 4 кроків у вас буде 5. Цей бонус діє один раз.</div>' +
+              '<div class="cf-dw-choices">' +
+                '<button type="button" class="cf-dw-choice-btn" id="b-yes">💛 Зробити внесок (-$' + donation + ' і +1 крок)</button>' +
+                '<button type="button" class="cf-dw-choice-btn" id="b-no">⏸️ Поберегти кошти цього разу</button>' +
+              '</div>' +
+            '</div>';
+          $('#b-yes').onclick = function() { state.stats.charity++;
+            state.cash = Math.max(0, state.cash - donation);
+            var gotExtra = state.maxTurns < 5;
+            if (gotExtra) state.maxTurns = 5;
+            var pts = addProgress(5);
+            finishTurn(gotExtra ? 'Ви зробили внесок (+' + pts + '%). Тепер у вас на один крок більше: не 4, а 5!' : 'Ви зробили внесок (+' + pts + '%). Додатковий крок ви вже отримали раніше.', 'Зробили благодійний внесок (+' + pts + '%' + (gotExtra ? ', +1 крок' : '') + ').');
+          };
+          $('#b-no').onclick = function() {
+            finishTurn('Ви залишили гроші при собі, але без додаткового розгону на наступному кроці (0%).', 'Поберегли кошти (0%).');
+          };
+        }
+        if (face === 4) {
+          container.innerHTML =
+            '<div class="cf-dw-event-card">' +
+              '<span class="cf-dw-tag cf-dw-tag-4">4 · Зарплата</span>' +
+              '<div style="font-weight:700;font-size:17px;margin-bottom:6px;">Настав час отримати зарплату</div>' +
+              '<div style="font-size:15px;color:#334155;">Сама на руки вона не потрапляє: ведучий видає її лише тоді, коли гравець попросить.<br>Вам належить: ' + payoutText() + '</div>' +
+              '<div class="cf-dw-choices">' +
+                '<button type="button" class="cf-dw-choice-btn" id="s-claim">💰 Попросити у ведучого зарплату (+$' + state.flow + ')</button>' +
+                
+                '<button type="button" class="cf-dw-choice-btn" id="s-miss">😶 Не просити зарплату: ведучий сам має її видати</button>' +
+              '</div>' +
+            '</div>';
+          $('#s-claim').onclick = function() { state.stats.asked++;
+            state.cash += Math.max(0, state.flow);
+            var basePts = state.flow > 1800 ? 14 : 10;
+            var pts = addProgress(basePts);
+            finishTurn('Ви вчасно отримали зарплату (+$' + state.flow + ').', 'Отримали зарплату +$' + state.flow + ' (+' + pts + '%).');
+          };
+          if ($('#s-refuse')) $('#s-refuse').onclick = function() {
+            var pts = addProgress(-3);
+            finishTurn('Ви відмовилися від власного ресурсу — рух трохи сповільнився (' + pts + '%).', 'Відмовилися від зарплати (' + pts + '%).');
+          };
+          $('#s-miss').onclick = function() { state.stats.missed++;
+            state.missedWindows++;
+            finishTurn('Ви чекали, що ведучий видасть зарплату сам, але не попросили її — тож вона пройшла повз (0%). Просити своє — корисна звичка.', 'Не попросили зарплату (0%).');
+          };
+        }
+        if (face === 5) {
+          var hasApt = state.assets.indexOf('apt3') !== -1;
+          var hasStock = state.assets.indexOf('stock') !== -1;
+          var hasAsset = hasApt || hasStock;
+          container.innerHTML =
+            '<div class="cf-dw-event-card">' +
+              '<span class="cf-dw-tag cf-dw-tag-5">5 · Ринок</span>' +
+              '<div style="font-weight:700;font-size:17px;margin-bottom:6px;">Покупець шукає угоду!</div>' +
+              '<div style="font-size:15px;color:#334155;">' +
+                (hasApt ? 'Покупець шукає саме таку угоду, як у вас, і готовий заплатити вигідну ціну!' :
+                 hasStock ? 'Ваш навчальний/інвестиційний крок уже приносить віддачу!' :
+                 'Покупець шукає невелику квартиру-студію, кав’ярню чи онлайн-курс і готовий заплатити хорошу ціну. Але у вас поки немає такої угоди, тож продати нічого. Тому важливо вчасно укладати малі угоди.') +
+              '</div>' +
+              '<div class="cf-dw-choices">' +
+                (hasApt ? '<button type="button" class="cf-dw-choice-btn" id="m-sell-apt">🏆 Продати угоду з вигодою (+$4 000)</button>' : '') +
+                (hasStock ? '<button type="button" class="cf-dw-choice-btn" id="m-sell-stock">📈 Зафіксувати хороший результат (+$2 500)</button>' : '') +
+                
+                '<button type="button" class="cf-dw-choice-btn" id="m-broker">🔎 Допомогти домовитися іншим і взяти комісію (+$700)</button>' +
+                '<button type="button" class="cf-dw-choice-btn" id="m-decline">⏭️ Залишити все як є</button>' +
+              '</div>' +
+            '</div>';
+          if (hasApt) {
+            $('#m-sell-apt').onclick = function() { state.stats.sold++;
+              state.cash += 4000;
+              var ai = state.assets.indexOf('apt3');
+              var gSold = state.assetGains[ai] || 0;
+              state.assets.splice(ai, 1);
+              state.assetGains.splice(ai, 1);
+              state.flow = state.flow - gSold;
+              state.openedWindows++;
+              var pts = addProgress(24);
+              finishTurn('Чудовий результат! Попередній крок допоміг вам отримати +$4 000.', 'Отримали вигоду +$4 000 (+' + pts + '%).');
+            };
+          }
+          if (hasStock) {
+            $('#m-sell-stock').onclick = function() { state.stats.sold++;
+              state.cash += 2500;
+              state.assets.splice(state.assets.indexOf('stock'), 1);
+              state.openedWindows++;
+              var pts = addProgress(20);
+              finishTurn('Вкладення окупилося: ви додали +$2 500!', 'Зафіксували результат +$2 500 (+' + pts + '%).');
+            };
+          }
+          $('#m-broker').onclick = function() {
+            state.cash += 700;
+            state.openedWindows++;
+            var pts = addProgress(8);
+            finishTurn('Ви допомогли іншим домовитися і заробили комісію +$700 (+' + pts + '%).', 'Отримали комісію +$700 (+' + pts + '%).');
+          };
+          $('#m-decline').onclick = function() {
+            state.missedWindows++;
+            finishTurn('Ви вирішили не поспішати — нагода пройшла повз (0%).', 'Залишили все як є (0%).');
+          };
+        }
+        if (face === 6) {
+          state.children++;
+          state.flow -= state.role.childCost;
+          var pts6 = addProgress(-4);
+          container.innerHTML =
+            '<div class="cf-dw-event-card">' +
+              '<span class="cf-dw-tag cf-dw-tag-6">6 · У вас народилася дитина</span>' +
+              '<div style="font-weight:700;font-size:17px;margin-bottom:6px;">У вас народилася дитина! 👶</div>' +
+              '<div style="font-size:15px;color:#334155;">Діти — це не лише радість, а й додаткові витрати: щокроку вони зростають на <strong>$' + state.role.childCost + '</strong> за крок. Ваша зарплата не змінилась, але витрати зросли, тож на кроці «Зарплата» ви отримуватимете <strong>$' + state.flow + '</strong>.<br><br><em>Це подія з життя: від неї не відмовляються, її просто приймають. Тому тут один варіант — прийняти.</em></div>' +
+              '<div class="cf-dw-choices">' +
+                '<button type="button" class="cf-dw-choice-btn" id="k-ok">📝 Прийняти з радістю (-$' + state.role.childCost + '/крок)</button>' +
+              '</div>' +
+            '</div>';
+          $('#k-ok').onclick = function() {
+            finishTurn('Дитина — це велика радість і додаткові витрати. Головне — тримати баланс (' + pts6 + '%).', 'Народилася дитина (-$' + state.role.childCost + '/крок).');
+          };
+        }
+      }
+      function showResult() {
+        $('#cf-screen-play').style.display = 'none';
+        $('#cf-screen-result').style.display = 'block';
+        $('#cf-step-badge').textContent = 'Фінал';
+        var passive = passiveNow(), need = expensesNow(), pct = coveragePct(), reached = passive > need, left = Math.max(0, need - passive + 1);
+        var title, desc;
+        if (reached) {
+          title = '🏆 Ви вийшли на велике коло!';
+          desc = 'Пасивний дохід перевищив ваші витрати. Тепер можна реалізувати мрію «' + state.dream.title + '».';
+        } else if (pct >= 40) {
+          title = '✨ Ви впевнено рухаєтесь до великого кола';
+          desc = 'Пасивний дохід уже покриває ' + pct + '% ваших витрат.';
+        } else if (pct > 0) {
+          title = '🌿 Перші кроки зроблено';
+          desc = 'Пасивний дохід покриває ' + pct + '% ваших витрат — це хороший початок.';
+        } else {
+          title = '☕ Пасивного доходу поки немає';
+          desc = 'Це цілком природний старт: частіше за все ми спочатку придивляємося. Далі — ваші перші угоди.';
+        }
+        $('#cf-res-title').textContent = title;
+        $('#cf-res-desc').textContent = desc;
+        $('#cf-res-dream').textContent = 'Шлях до великого кола';
+        $('#cf-res-pct').textContent = pct + '%';
+        $('#cf-res-fill').style.width = pct + '%';
+        var html = '';
+        personalLines().forEach(function(t) { html += '<div>• ' + t + '</div>'; });
+        if (reached) {
+          html += '<div>• <strong>Велике коло:</strong> ви вже тут. Тільки на великому колі можна реалізувати мрію «' + state.dream.title + '».</div>';
+        } else {
+          html += '<div>• <strong>До великого кола залишається:</strong> ще ' + money(left) + ' пасивного доходу за крок, щоб він перевищив ваші витрати (зараз ' + money(passive) + ', витрати ' + money(need) + '). Тільки на великому колі можна реалізувати мрію «' + state.dream.title + '».</div>';
+        }
+        var now = { passive: passive, spent: state.stats.spent };
+        if (lastRun) {
+          var dp = now.passive - lastRun.passive;
+          html += '<div style="background:#f1f5f9;border-radius:12px;padding:10px 12px;"><strong>Порівняння з попередньою спробою:</strong> пасивний дохід був ' + money(lastRun.passive) + ', тепер ' + money(now.passive) + (dp > 0 ? ' ↑' : dp < 0 ? ' ↓' : ' (без змін)') + '; тринькань було ' + lastRun.spent + ', тепер ' + now.spent + '.</div>';
+        }
+        lastRun = now;
+        $('#cf-res-insights').innerHTML = html;
+      }
+      btnStart.onclick = function() {
+        state.turn = 0;
+        state.maxTurns = 4;
+        state.dealShown = false;
+        state.deck = buildDeck();
+        state.stats = { spent: 0, held: 0, deals: 0, dealSkipped: 0, asked: 0, missed: 0, charity: 0, sold: 0 };
+        state.cash = state.role.savings + state.role.flow;
+        state.flow = state.role.flow;
+        state.baseFlow = state.role.flow;
+        state.progress = 10;
+        state.assets = [];
+        state.assetGains = [];
+        state.charityBoost = false;
+        state.openedWindows = 0;
+        state.missedWindows = 0;
+        state.children = 0;
+        state.history = [];
+        $('#cf-screen-setup').style.display = 'none';
+        $('#cf-screen-result').style.display = 'none';
+        $('#cf-screen-play').style.display = 'block';
+        $('#cf-log').innerHTML = '';
+        $('#cf-event-container').innerHTML = '';
+        $('#cf-dice-box').textContent = '🎲';
+        $('#cf-dice-hint').textContent = 'Натисніть велику кнопку нижче, щоб відкрити подію кроку';
+        $('#cf-roll-btn').style.display = 'inline-flex';
+        updateHUD();
+      };
+      $('#cf-roll-btn').onclick = function() {
+        var diceEl = $('#cf-dice-box');
+        $('#cf-roll-btn').style.display = 'none';
+        diceEl.classList.add('rolling');
+        setTimeout(function() {
+          diceEl.classList.remove('rolling');
+          state.turn++;
+          state.cashBefore = state.cash;
+          state.flowBefore = state.flow;
+          var face = (state.deck && state.deck.length) ? state.deck.shift() : Math.floor(Math.random() * 6) + 1;
+          diceEl.textContent = face;
+          $('#cf-dice-hint').textContent = 'Випав крок №' + face;
+          updateHUD();
+          handleFace(face);
+          var evBox = $('#cf-event-container');
+          if (evBox && evBox.scrollIntoView) evBox.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 400);
+      };
+      $('#cf-restart-btn').onclick = function() {
+        $('#cf-screen-result').style.display = 'none';
+        $('#cf-screen-setup').style.display = 'block';
+        $('#cf-step-badge').textContent = 'Старт';
+        showDreamStep();
+      };
+      renderSetup();
+    })();
+  </script>
+</div>
+</div>
+<script>
+(function () {
+  var CFG = {
+    contactUrl: '',
+    videoUrl: 'https://www.youtube.com/shorts/_tshIdGBgjo',
+    advancedUrl: 'inline'
+  };
+
+  var DREAMS = [
+    { id: 'sea', t: '🏖️ Відпочинок біля моря', d: 'Час для себе, спокій і відновлення сил' },
+    { id: 'world', t: '🌍 Подорож світом', d: 'Побачити те, про що давно мрієте' },
+    { id: 'space', t: '🏛️ Власний простір або проєкт для людей', d: 'Справа, яка має сенс' },
+    { id: 'home', t: '🏡 Власний дім або квартира', d: 'Своє місце й відчуття опори' },
+    { id: 'studio', t: '🪑 Власна студія або кабінет', d: 'Своє затишне місце для улюбленої справи' }
+  ];
+  var ROLES = [
+    { id: 'spec', t: '📚 Викладач або спеціаліст', d: 'Рівний ритм, багато відповідальності' },
+    { id: 'lead', t: '💼 Керівник або проєктна робота', d: 'Багато задач і постійна напруга' },
+    { id: 'free', t: '✍️ Фриланс або творча справа', d: 'Вільний графік, нестабільні гроші' },
+    { id: 'med', t: '🩺 Лікар або медична сфера', d: 'Дбаєте про інших, часто забуваєте про себе' },
+    { id: 'it', t: '💻 ІТ-спеціаліст або інженер', d: 'Хороший дохід і багато роботи за екраном' }
+  ];
+
+  var SITS = [
+    [
+      { no: ['free'], t: 'Прийшла премія',
+        p: 'Після довгих тижнів роботи на картку прийшла премія. Ви втомлені й водночас раді.',
+        q: 'Що ви робите першим?',
+        c: [
+          { a: 'Нарешті видихаю: купую собі щось приємне й планую поїздку', k: 'exhale', r: 'Приємно й заслужено. Але гроші швидко розчинилися, а відчуття, що ви знову на місці, лишилося.' },
+          { a: 'Закриваю дірки: борги, терміновий ремонт, рахунки', k: 'hole', r: 'Стало спокійніше. Але премія пішла на «латання», і на щось нове вже не лишилося.' },
+          { a: 'Ділю: частину відкладаю, трохи лишаю на радість', k: 'support', r: 'Ви дали собі і відпочинок, і опору. Невелика, але чесна рівновага.' }
+        ] },
+      { t: 'Повернули борг',
+        p: 'Знайома віддала гроші, про які ви майже забули. Раптом з’явилася сума, якої ви не планували.',
+        q: 'Що ви з нею робите?',
+        c: [
+          { a: 'Одразу витрачаю на себе: давно цього хотілося', k: 'exhale', r: 'Було приємно, але вже за тиждень здається, ніби цих грошей і не було.' },
+          { a: 'Ховаю «на чорний день» і нікому про це не кажу', k: 'control', r: 'Спокійніше, але гроші лежать без діла, а ви ніби чекаєте біди.' },
+          { a: 'Частину на приємне, частину на свою мрію', k: 'support', r: 'Ви не відмовили собі в радості й не забули про мрію.' }
+        ] },
+      { t: 'Подарунок від рідних',
+        p: 'На день народження рідні подарували гроші й сказали: «Витрать на себе».',
+        q: 'Як ви вчините?',
+        c: [
+          { a: 'Відкладаю на рахунки: вдома й так багато нагального', k: 'hole', r: 'Рахунки закрито, а подарунок так і не став подарунком для вас.' },
+          { a: 'Влаштовую свято для всіх і витрачаю все', k: 'exhale', r: 'Було щиро й гучно. Про себе й мрію ви згадали вже потім.' },
+          { a: 'Купую те, що давно відкладалося, і трохи лишаю на мрію', k: 'support', r: 'Ви прийняли подарунок і не забули про майбутнє.' }
+        ] },
+      { biz: true, only: ['free'], t: 'Замовник нарешті оплатив рахунок',
+        p: 'Великий замовник оплатив проєкт, який ви чекали кілька тижнів. На карті з’явилася велика сума.',
+        q: 'Що ви робите першим?',
+        c: [
+          { a: 'Нарешті видихаю: купую собі щось приємне й планую поїздку', k: 'exhale', r: 'Заслужено! Але гроші швидко розчинилися, а наступні замовлення ще невідомі.' },
+          { a: 'Закриваю дірки: борги, податки, терміновий ремонт', k: 'hole', r: 'Стало спокійніше. Але все пішло на «латання», і на розвиток справи не лишилося.' },
+          { a: 'Ділю: частину відкладаю, трохи лишаю на радість, частину вкладаю в справу', k: 'support', r: 'У вас є і відпочинок, і запас, і рух уперед. Це зріла рівновага.' }
+        ] },
+      { biz: true, t: 'Перший прибуток від справи',
+        p: 'Ваша маленька справа вперше принесла гідну суму за місяць. Це не зарплата, а саме те, що ви створили.',
+        q: 'Що ви робите з цими грошима?',
+        c: [
+          { a: 'Святкую: купую собі велику річ, яку давно хотілося', k: 'exhale', r: 'Радість заслужена, але на розвиток справи нічого не лишилося.' },
+          { a: 'Закриваю всі борги й старі рахунки, на розвиток нічого не лишається', k: 'hole', r: 'Спокійніше, але справа так і не отримала нового поштовху.' },
+          { a: 'Ділю на три частини: запас, розвиток справи й радість', k: 'support', r: 'Ви годуєте і справу, і себе. Така рівновага тримає надовго.' }
+        ] },
+      { biz: true, t: 'Партнер приніс вашу частку',
+        p: 'Партнер по спільній справі повернув вашу частку прибутку, трохи більшу, ніж ви чекали.',
+        q: 'Що ви відчуваєте і що робите?',
+        c: [
+          { a: 'Ховаю усе на всякий випадок: раптом наступного місяця не буде', k: 'control', r: 'Запас потрібен, але тривога не дає вам скористатися успіхом.' },
+          { a: 'Одразу витрачаю на себе: нарешті є за що', k: 'exhale', r: 'Приємно, але справа лишилася без нових вкладень.' },
+          { a: 'Вкладаю половину в розвиток і домовляюся про наступні кроки з партнером', k: 'support', r: 'Спільна розмова про гроші робить справу міцнішою.' }
+        ] }
+    ],
+    [
+      { biz: true, t: 'З’явилася можливість',
+        p: 'Знайома пропонує вкластися разом у маленьку справу, яка вже працює, наприклад у кіоск із кавою. Потрібна частина ваших заощаджень.',
+        q: 'Що ви відчуваєте і що робите?',
+        c: [
+          { a: 'Думаю й вагаюся, поки можливість не мине', k: 'doubt', r: 'Ви уникли ризику, але разом із ним і шансу. Сумніви інколи забирають більше, ніж помилка.' },
+          { a: 'Вкладаюся, але хочу робити все самостійно, без партнерів і порад', k: 'control', r: 'Ви сміливі й відповідальні. Але тягнути все самому важко, і сили закінчуються швидко.' },
+          { a: 'Починаю з малого: ставлю запитання й вкладаю невелику частину', k: 'support', r: 'Малий крок і розмова з тими, хто вже це пройшов, — надійна опора.' }
+        ] },
+      { biz: true, t: 'Курс, який міг би змінити напрям',
+        p: 'Ви бачите навчання, яке відкриває нові можливості. Воно коштує як невелика відпустка, а на рішення є кілька днів.',
+        q: 'Що ви робите?',
+        c: [
+          { a: 'Довго читаю відгуки, і термін спливає', k: 'doubt', r: 'Ви ретельно зважили все, але двері тихо зачинилися.' },
+          { a: 'Записуюся, але нікому не кажу: раптом не вийде', k: 'control', r: 'Ви рішучі, але з тривогою наодинці. Поділитися було б легше.' },
+          { a: 'Питаю в тих, хто вже навчався, і обираю частковий формат', k: 'support', r: 'Ви взяли від рішення головне й залишили собі запас.' }
+        ] },
+      { biz: true, t: 'Спільна справа з подругою',
+        p: 'Подруга кличе разом винайняти маленьку кімнату для спільної справи. Треба внести завдаток.',
+        q: 'Як ви реагуєте?',
+        c: [
+          { a: 'Відмовляюся одразу: так спокійніше', k: 'doubt', r: 'Ви захистили себе від ризику, але й від можливості.' },
+          { a: 'Погоджуюся й беру на себе все: домовленості, гроші, облік', k: 'control', r: 'Ви відповідальні, але така ноша швидко вимотує.' },
+          { a: 'Прошу день на роздуми й обговорюю умови разом', k: 'support', r: 'Спільні рішення міцніші, коли в них є час і розмова.' }
+        ] },
+      { biz: true, t: 'Кав’ярня на розі',
+        p: 'Знайома переїжджає й пропонує вам забрати маленьку кав’ярню: обладнання вже є, потрібен перший внесок.',
+        q: 'Як ви реагуєте?',
+        c: [
+          { a: 'Кажу, що подумаю, і більше не повертаюся до цієї розмови', k: 'doubt', r: 'Кав’ярню забрав хтось інший, а питання «а якби?» лишилося з вами.' },
+          { a: 'Беру все на себе: закупівлі, зміни, облік, і працюю без вихідних', k: 'control', r: 'Справа пішла, але ви майже не відпочиваєте. Так вигорають навіть успішні власники.' },
+          { a: 'Прошу показати цифри за місяць і домовляюся про розстрочку внеску', k: 'support', r: 'Ви дивитеся на справу тверезо й залишаєте собі запас міцності.' }
+        ] },
+      { biz: true, t: 'Замовлення на пошиття',
+        p: 'Вам пропонують пошити 20 костюмів для заходу. Тканину треба купити наперед за власні гроші, а оплата буде після здачі.',
+        q: 'Що ви відповідаєте?',
+        c: [
+          { a: 'Відмовляюся: а раптом не заплатять', k: 'doubt', r: 'Ризику немає, але немає й замовлення. Страх виграв без бою.' },
+          { a: 'Погоджуюся й шию все до ночі сам: нікому не довіряю частину роботи', k: 'control', r: 'Замовлення виконано, але ви виснажені. Допомога зекономила б сили.' },
+          { a: 'Прошу передоплату на тканину, фіксую умови письмово й шукаю помічника', k: 'support', r: 'Ви взяли замовлення й захистили себе. Ясні домовленості — теж турбота про себе.' }
+        ] },
+      { biz: true, t: 'Організувати захід',
+        p: 'Вас просять організувати великий захід. Зал і частування для гостей треба оплатити наперед, а гроші ви отримаєте після.',
+        q: 'Що ви робите?',
+        c: [
+          { a: 'Відмовляюся: надто багато невідомого', k: 'doubt', r: 'Вам спокійно, але шанс показати себе пройшов повз.' },
+          { a: 'Беруся за все сам: від афіші до прибирання', k: 'control', r: 'Захід відбувся, але ви виснажені. Розподіл ролей зберіг би вам сили.' },
+          { a: 'Домовляюся про передоплату й ділю ролі: техніка, гості, зал', k: 'support', r: 'Командна робота робить масштаб посильним, а вас — спокійнішими.' }
+        ] },
+      { biz: true, t: 'Квартира, яку можна здавати',
+        p: 'Продається невелика студія за $35 000. Банк пропонує кредит на пільгових умовах: перший внесок $7 000. Орендарі вже готові платити близько $250 на місяць.',
+        q: 'Що ви робите?',
+        c: [
+          { a: 'Кажу, що це надто велика сума, і закриваю тему', k: 'doubt', r: 'Ви уникли великого зобов’язання, але й шансу створити стабільний дохід.' },
+          { a: 'Беру кредит, нікому не кажу й не рахую, чи вистачить грошей', k: 'control', r: 'Рішуче, але без розрахунків і поради це ризик, який лягає лише на вас.' },
+          { a: 'Рахую платіж за кредит і оренду, раджуся з фахівцем і вирішую після цифр', k: 'support', r: 'Спокійні розрахунки й порада роблять велике рішення зрозумілим.' }
+        ] },
+      { biz: true, t: 'Частка у чужій кав’ярні',
+        p: 'Знайомі відкривають кав’ярню й пропонують вам частку 20% за $4 000. Прибуток ділитимуть щомісяця.',
+        q: 'Що ви відповідаєте?',
+        c: [
+          { a: 'Погоджуюся одразу, бо боюся пропустити шанс', k: 'exhale', r: 'Азарт підштовхнув вас уперед, але цифр і умов виходу ви так і не побачили.' },
+          { a: 'Хочу частку, але вимагаю, щоб усе вирішувала тільки я', k: 'control', r: 'Бажання контролю відлякало партнерів, і домовленості не склалися.' },
+          { a: 'Прошу бізнес-план, умови виходу з частки й вкладаю частину суми', k: 'support', r: 'Ви вкладаєтеся з відкритими очима й захищаєте себе умовами.' }
+        ] },
+      { biz: true, t: 'Обладнання, яке працює на вас',
+        p: 'Можна купити вживаний апарат для друку або кабінетне обладнання за $1 500 і здавати майстрам у годинну оренду.',
+        q: 'Що ви робите?',
+        c: [
+          { a: 'Купую найдорожчий новий варіант, щоб усе було ідеально', k: 'exhale', r: 'Ідеально, але витрат більше, ніж потрібно для старту.' },
+          { a: 'Довго шукаю вигідніший варіант і так нічого не купую', k: 'doubt', r: 'Ви шукали ідеальну угоду, а час минав без доходу.' },
+          { a: 'Купую вживане, домовляюся з двома майстрами наперед і рахую окупність', k: 'support', r: 'Невеликий крок з розрахунком дає перший пасивний дохід.' }
+        ] },
+      { biz: true, t: 'Банківський депозит',
+        p: 'Банк пропонує депозит під відсоток: гроші лежать і приростають без вашої участі.',
+        q: 'Як ви вчините?',
+        c: [
+          { a: 'Кладу все: так найспокійніше', k: 'control', r: 'Спокійно, але на справи й розвиток нічого не лишилося.' },
+          { a: 'Не довіряю банкам і тримаю готівку вдома', k: 'doubt', r: 'Гроші лежать під боком, але нічого не заробляють.' },
+          { a: 'Кладу частину, решту лишаю на справу й на радість', k: 'support', r: 'Ви створили невеликий запас і не зупинили розвиток.' }
+        ] },
+      { biz: true, t: 'Пільгова іпотека на своє житло',
+        p: 'З’явилася можливість купити своє житло за пільговою іпотекою. Платіж щомісяця буде відчутним, але ця квартира ваша.',
+        q: 'Що ви робите?',
+        c: [
+          { a: 'Відкладаю рішення, поки не стане «ідеальний момент»', k: 'doubt', r: 'Ідеальний момент не настає сам, а умови можуть змінитися.' },
+          { a: 'Беру іпотеку, не читаючи всіх умов, щоб не гаяти час', k: 'exhale', r: 'Швидко, але деякі пункти ви помітите вже пізніше.' },
+          { a: 'Рахую щомісячний платіж, читаю умови й питаю про підводні камені', k: 'support', r: 'Усвідомлене рішення про житло дає і спокій, і опору.' }
+        ] }
+    ],
+    [
+      { t: 'Тиждень був важким',
+        p: 'Ви виснажені. Друзі кличуть у кафе, а у вас був план відкласти гроші на мрію.',
+        q: 'Як ви вчините?',
+        c: [
+          { a: 'Іду й плачу за всіх, щоб нікому не відмовляти', k: 'exhale', r: 'Вечір теплий, але рахунок більший, ніж ви планували. Турбота про інших інколи з’їдає турботу про себе.' },
+          { a: 'Іду, але наперед визначаю суму, яку готові витратити', k: 'support', r: 'Ви дали собі радість і не втратили курс. Межа допомагає відпочивати спокійно.' },
+          { a: 'Відмовляюся й лишаюся вдома, щоб не витратити ані копійки', k: 'control', r: 'Гроші збережено, але ви без підтримки й відпочинку. Жорсткий контроль теж втомлює.' }
+        ] },
+      { t: 'Розпродаж у стрічці',
+        p: 'Після виснажливого дня ви гортаєте стрічку, а там розпродаж того, про що давно мріялося. Кошик уже зібрано.',
+        q: 'Що ви робите?',
+        c: [
+          { a: 'Оформлюю одразу: сьогодні мені це потрібно', k: 'exhale', r: 'Хвилина радості, а ввечері приходить думка: «А чи треба було?»' },
+          { a: 'Закриваю сторінку й не купую нічого, навіть потрібного', k: 'control', r: 'Ви втрималися, але разом зі спокусою відмовили собі й у турботі.' },
+          { a: 'Залишаю в кошику на добу: якщо захочеться й завтра, куплю', k: 'support', r: 'Пауза повернула вам вибір: тепер це рішення, а не імпульс.' }
+        ] },
+      { t: 'Вихідний без планів',
+        p: 'Нарешті вільний день, а в голові лише список справ і рахунків.',
+        q: 'Як ви його проводите?',
+        c: [
+          { a: 'Вмикаю серіал і гортаю телефон до ночі', k: 'exhale', r: 'Було тихо, але ввечері відпочинку ви так і не відчули.' },
+          { a: 'Беруся за список справ: відпочину потім', k: 'hole', r: 'Багато зроблено, а на себе сил не лишилося.' },
+          { a: 'Планую одну приємну справу й одну потрібну, не більше', k: 'support', r: 'Ви поділили день між «треба» й «хочу», і він став вашим.' }
+        ] },
+      { biz: true, t: 'Вигорання посеред запуску',
+        p: 'Ви запускаєте свій проєкт і вперше відчуваєте, що сил практично немає.',
+        q: 'Що ви робите?',
+        c: [
+          { a: 'Працюю ще більше: зупинитися означає програти', k: 'control', r: 'Робота йде, але вона забирає і ресурс, і радість. Так вигорання тільки наростає.' },
+          { a: 'Беру тиждень без роботи й вимикаю телефон, справа стоїть', k: 'exhale', r: 'Ви відпочили, але повернулися до гори невирішених питань.' },
+          { a: 'Скорочую список до трьох головних справ і прошу допомоги', k: 'support', r: 'Менше справ, більше сил. Підтримка робить запуск легшим.' }
+        ] },
+      { biz: true, t: 'Дорогий інструмент для справи',
+        p: 'Для вашої справи є дороге обладнання або програма, яка обіцяє полегшити роботу.',
+        q: 'Що ви вирішуєте?',
+        c: [
+          { a: 'Купую одразу: так усе стає по-справжньому', k: 'exhale', r: 'Інструмент хороший, але бюджет просів, а віддача ще попереду.' },
+          { a: 'Відкладаю: може, і без нього обійдуся, і так нічого не купую', k: 'doubt', r: 'Ви заощадили, але робота йде повільніше, ніж могла б.' },
+          { a: 'Беру в оренду або пробую пробну версію', k: 'support', r: 'Ви перевіряєте вигоду, перш ніж вкладати великі гроші.' }
+        ] }
+    ],
+    [
+      { t: 'Несподівана витрата',
+        p: 'Зламалася пральна машина, а в той самий тиждень близька людина просить допомоги.',
+        q: 'Що ви робите?',
+        c: [
+          { a: 'Закриваю все з накопичень, запасу не лишається', k: 'hole', r: 'Проблему розв’язано, але подушки безпеки більше немає, і наступна несподіванка вдарить сильніше.' },
+          { a: 'Розповідаю близьким і прошу поради чи допомоги', k: 'support', r: 'Ви не лишилися з цим наодинці. Часто спільне рішення виявляється простішим.' },
+          { a: 'Беру в борг і нікому не розповідаю: впораюся сам', k: 'control', r: 'Ви впоралися, але понесли все на собі. Мовчання робить навантаження важчим.' }
+        ] },
+      { t: 'Прохання позичити',
+        p: 'Знайомий просить у борг велику суму. Відмовити незручно, а у вас є лише невеликий запас.',
+        q: 'Що ви відповідаєте?',
+        c: [
+          { a: 'Віддаю все, що є, і лишаюся без запасу', k: 'hole', r: 'Ви допомогли, але самі лишилися без опори.' },
+          { a: 'Чесно кажу, яку суму можу дати, і даю лише її', k: 'support', r: 'Ви зберегли і доброту, і власну межу.' },
+          { a: 'Ухиляюся від розмови, поки питання саме не зникне', k: 'doubt', r: 'Неприємної розмови немає, але напруга лишилася з вами.' }
+        ] },
+      { t: 'Раптом заболіло',
+        p: 'Треба терміново до лікаря, і це дорожче, ніж ви думали.',
+        q: 'Що ви робите?',
+        c: [
+          { a: 'Відкладаю візит: може, само минеться', k: 'doubt', r: 'Інколи «потім» обходиться дорожче за «зараз».' },
+          { a: 'Іду й оплачую з усіх накопичень', k: 'hole', r: 'Здоров’я на першому місці, але запасу вже майже немає.' },
+          { a: 'Питаю про розстрочку чи інший варіант і раджуся з близькими', k: 'support', r: 'Ви шукаєте вихід разом, а не поспіхом чи мовчки.' }
+        ] },
+      { biz: true, t: 'Клієнт просить знижку',
+        p: 'Постійний клієнт просить знижку й каже, що інакше піде до конкурентів.',
+        q: 'Що ви відповідаєте?',
+        c: [
+          { a: 'Погоджуюся на знижку на все: аби тільки не втратити клієнта', k: 'hole', r: 'Клієнт лишився, але ви працюєте майже безкоштовно й втрачаєте сили.' },
+          { a: 'Жорстко відмовляю: працюю тільки за повною ціною', k: 'control', r: 'Принцип збережено, але клієнт пішов. Іноді гнучкість теж сила.' },
+          { a: 'Пропоную знижку лише за більший обсяг замовлення', k: 'support', r: 'Ви збережете стосунки й свою ціну. Домовленість — це обмін, а не поступка.' }
+        ] },
+      { biz: true, t: 'Клієнт скасував замовлення',
+        p: 'За день до здачі клієнт скасував велике замовлення, а матеріали вже куплені.',
+        q: 'Що ви робите?',
+        c: [
+          { a: 'Беру всі витрати на себе й нічого не кажу', k: 'hole', r: 'Ви зберегли відносини, але втратили гроші й повагу до власних зусиль.' },
+          { a: 'Скандалю й обриваю співпрацю назавжди', k: 'control', r: 'Емоції вилилися, але двері зачинилися. Потім шкода витраченої енергії.' },
+          { a: 'Прошу компенсувати витрати й пропоную перенести дату', k: 'support', r: 'Ви захистили свої інтереси й залишили шанс на співпрацю.' }
+        ] },
+      { biz: true, t: 'Партнер не виконав обіцянку',
+        p: 'Партнер по справі не зробив свою частину, а терміни горять.',
+        q: 'Що ви робите?',
+        c: [
+          { a: 'Роблю його частину сам і мовчу', k: 'control', r: 'Терміни збережено, але образа накопичується, а розмова так і не відбулася.' },
+          { a: 'Відкладаю розмову: може, само налагодиться', k: 'doubt', r: 'Проблема не зникла, а лише виросла.' },
+          { a: 'Спокійно проговорюю домовленості й розподіляю відповідальність заново', k: 'support', r: 'Ясні правила знімають напруження й захищають справу.' }
+        ] },
+      { biz: true, t: 'Орендар затримав плату',
+        p: 'Орендар квартири, яку ви здаєте, затримав оплату на два тижні, а платіж за кредит уже підходить.',
+        q: 'Що ви робите?',
+        c: [
+          { a: 'Мовчки покриваю платіж зі своїх і нічого не кажу', k: 'hole', r: 'Ви вирішили проблему сам, але орендар так і не зрозумів, що це важливо.' },
+          { a: 'Одразу погрожую виселенням', k: 'control', r: 'Тиск не повернув гроші, а стосунки зіпсовано.' },
+          { a: 'Спокійно говорю з орендарем і фіксую нову дату письмово', k: 'support', r: 'Ясна домовленість зберегла і стосунки, і ваш дохід.' }
+        ] }
+    ],
+    [
+      { t: 'Гроші знову закінчилися',
+        p: 'Наприкінці місяця ви бачите, що грошей майже немає, і не зовсім зрозуміло, куди вони поділися.',
+        q: 'Що ви робите?',
+        c: [
+          { a: 'Мовчу й працюю далі: думати про це шкода сил', k: 'hole', r: 'Коло тримається на втомі. Перший крок до виходу — просто помітити, куди йдуть гроші.' },
+          { a: 'Записую витрати за тиждень, щоб просто подивитися', k: 'support', r: 'Ви не засуджуєте себе, а спостерігаєте. З цього починаються зміни.' },
+          { a: 'Складаю суворий бюджет і забороняю собі зайве', k: 'control', r: 'Контроль дає відчуття порядку, але надовго його рідко вистачає, якщо забрати всю радість.' }
+        ] },
+      { t: 'Розмова про гроші',
+        p: 'Близька людина раптом питає: «А що ти взагалі хочеш від грошей?»',
+        q: 'Що ви відповідаєте?',
+        c: [
+          { a: 'Не знаю, давайте краще змінимо тему', k: 'doubt', r: 'Тема лишилася непроговореною, а відповідь так і не з’явилася.' },
+          { a: 'Відповідаю чесно, навіть якщо звучить несміливо', k: 'support', r: 'Коли бажання вимовлено вголос, воно стає ближчим і зрозумілішим.' },
+          { a: 'Кажу, що сам усе розрахую й допомога не потрібна', k: 'control', r: 'Ви показали силу, але розмова, що могла зблизити, не відбулася.' }
+        ] },
+      { t: 'Маленька перемога',
+        p: 'Ви помітили, що за цей місяць відклали хоч невелику суму.',
+        q: 'Як ви до цього ставитеся?',
+        c: [
+          { a: 'Одразу витрачаю її на нагороду собі', k: 'exhale', r: 'Приємно, але перший внесок у мрію так і не з’явився.' },
+          { a: 'Думаю: це дрібниця, нічого не змінить', k: 'doubt', r: 'Маленькі кроки легко знецінити, а вони й складають шлях.' },
+          { a: 'Радію й залишаю як перший внесок у мрію', k: 'support', r: 'Ви помітили свій прогрес і дали йому місце.' }
+        ] },
+      { biz: true, t: 'Новий проєкт, а сил немає',
+        p: 'Вам пропонують великий вигідний проєкт, але ви вже на межі виснаження.',
+        q: 'Що ви робите?',
+        c: [
+          { a: 'Беруся за все: відпочину потім', k: 'control', r: 'Гроші будуть, але відчуття втоми теж. «Потім» легко стає «ніколи».' },
+          { a: 'Відмовляюся без пояснень і картаю себе за це', k: 'doubt', r: 'Ви себе зберегли, але самокритика забрала частину спокою.' },
+          { a: 'Беру частину, решту делегую й чесно називаю терміни', k: 'support', r: 'Ви використали шанс і пошанували свої межі.' }
+        ] },
+      { biz: true, t: 'Що далі зі справою',
+        p: 'Ваша справа йде, але приносить небагато. Перед вами кілька шляхів розвитку.',
+        q: 'Що ви обираєте?',
+        c: [
+          { a: 'Збільшую обсяги й працюю ще більше', k: 'control', r: 'Дохід росте, але з ним ростуть і втома, і залежність від вас.' },
+          { a: 'Чекаю ідеального моменту, щоб щось змінювати', k: 'doubt', r: 'Ідеальний момент так і не настав, а час спливає.' },
+          { a: 'Обираю один напрям і пробую його невеликим кроком', k: 'support', r: 'Малі експерименти дають відповіді без великих ризиків.' }
+        ] },
+      { biz: true, t: 'Вдалий запуск',
+        p: 'Ваш невеликий продукт помітили в соцмережах, і замовлень стало більше, ніж ви встигаєте.',
+        q: 'Що ви робите?',
+        c: [
+          { a: 'Святкую й планую відпочинок, а замовлення потім', k: 'exhale', r: 'Радість заслужена, але хвиля інтересу не чекає.' },
+          { a: 'Беру все на себе й намагаюся встигнути самотужки', k: 'control', r: 'Ви виконали частину, а решту втратили через виснаження.' },
+          { a: 'Залучаю помічника й трохи піднімаю ціну', k: 'support', r: 'Попит став вашою опорою, а не тягарем.' }
+        ] },
+      { biz: true, t: 'Продати справу чи розвивати',
+        p: 'Вашу невелику справу оцінили в хороші гроші й пропонують її купити.',
+        q: 'Що ви вирішуєте?',
+        c: [
+          { a: 'Продаю й одразу витрачаю все на розкіш', k: 'exhale', r: 'Було приємно, але справа й джерело доходу зникли разом із грошима.' },
+          { a: 'Не продаю й не слухаю жодних пропозицій: це тільки моє', k: 'control', r: 'Ви зберегли контроль, але могли побачити й інші варіанти.' },
+          { a: 'Ділю: частину продаю, решту вкладаю в розвиток і запас', k: 'support', r: 'Ви взяли вигоду й залишили собі ґрунт під ногами.' }
+        ] }
+    ]
+  ];
+  var lastV = [-1, -1, -1, -1, -1];
+  function shuffleArr(a) {
+    for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+    return a;
+  }
+
+  var PAT = {
+    exhale: { n: 'Швидкий видих',
+      m: 'Коли стає важко, ви одразу даруєте собі видих. Це людське й зрозуміле: втома просить турботи. Але інколи після такого видиху лишається відчуття, що ви знову бігаєте по колу.',
+      g: 'Ви вмієте піклуватися про себе та інших.',
+      h: 'Спробуйте залишати для себе і радість, і маленьку частину для майбутнього.' },
+    hole: { n: 'Закриття дірок',
+      m: 'Ви першими кидаєтеся закривати нагальне: рахунки, борги, терміновості. Це відповідально. Але на мрії та розвиток уже не лишається ні сил, ні ресурсу.',
+      g: 'Ви відповідальні й надійні.',
+      h: 'Спробуйте відкладати навіть дуже малий внесок на майбутнє, щоб відчувати рух.' },
+    doubt: { n: 'Сумніви замість дії',
+      m: 'Ви ретельно зважуєте, і це береже від ризику. Але інколи можливості минають, поки ви обмірковуєте. Хочеться бути впевненим, а впевненість приходить вже з дією.',
+      g: 'Ви обережні й уважні до деталей.',
+      h: 'Малий крок і розмова з людиною, яка вже пройшла цей шлях, допомагають вийти з кола сумнівів.' },
+    control: { n: 'Бажання все втримати самому',
+      m: 'Ви звикли розраховувати лише на себе й рідко просите допомоги. Це сила, але вона дорого коштує: втома накопичується, а варіанти бачаться вужчими.',
+      g: 'Ви самостійні й витривалі.',
+      h: 'Підтримка — не слабкість. Коли поруч є люди, легше помітити нові варіанти.' },
+    support: { n: 'Опора і маленькі кроки',
+      m: 'Ви шукаєте рівновагу: даєте собі і радість, і опору, не боїтеся питати й діяти потроху. Такий підхід бережливий до вас і до ваших ресурсів.',
+      g: 'Ви вже діяєте спокійно й тверезо.',
+      h: 'У справжній грі можна перевірити цей підхід у складніших, менш передбачуваних ситуаціях.' }
+  };
+
+  var st = { screen: 'welcome', dream: null, role: null, i: 0, sel: null, tally: {} };
+  var head = document.getElementById('head');
+  var main = document.getElementById('main');
+  var foot = document.getElementById('foot');
+
+  function find(arr, id) { return arr.filter(function (x) { return x.id === id; })[0]; }
+  function resetRun() {
+    st.i = 0; st.sel = null; st.tally = { exhale: 0, hole: 0, doubt: 0, control: 0, support: 0 };
+    var bizSteps = shuffleArr([0, 2, 3, 4]).slice(0, 2); bizSteps.push(1);
+    st.plan = SITS.map(function (arr, i) {
+      var ok = arr.filter(function (v) { return (!v.no || v.no.indexOf(st.role) < 0) && (!v.only || v.only.indexOf(st.role) >= 0); });
+      var wantBiz = bizSteps.indexOf(i) >= 0;
+      var sub = ok.filter(function (v) { return !!v.biz === wantBiz; });
+      if (!sub.length) sub = ok;
+      var pool = sub.filter(function (v) { return v.t !== lastV[i]; });
+      if (!pool.length) pool = sub;
+      var v = pool[Math.floor(Math.random() * pool.length)];
+      lastV[i] = v.t;
+      return { t: v.t, p: v.p, q: v.q, c: shuffleArr(v.c.slice()) };
+    });
+  }
+  function setHead(h) { head.innerHTML = h; }
+  function setFoot(h) { foot.innerHTML = h; foot.style.display = h ? '' : 'none'; }
+  function top() { window.scrollTo(0, 0); }
+
+  function pick() {
+    var order = ['hole', 'exhale', 'doubt', 'control'], best = 'hole', max = -1;
+    order.forEach(function (k) { if (st.tally[k] > max) { max = st.tally[k]; best = k; } });
+    return st.tally.support > max ? 'support' : best;
+  }
+
+  function welcome() {
+    st.screen = 'welcome';
+    setHead('<div class="brand">Шлях до мрії</div>');
+    main.innerHTML = '<div class="fade"><h1>Привіт! Давайте подивимося на ваші звички збоку</h1>' +
+      '<p>Тут немає правильних відповідей і складних таблиць. Кілька життєвих ситуацій — і тепла підказка про те, як ви зазвичай обираєте.</p>' +
+      '<ol class="pts"><li><b>1</b><span>Оберіть мрію та роль</span></li>' +
+      '<li><b>2</b><span>Пройдіть 4 життєві ситуації</span></li>' +
+      '<li><b>3</b><span>Отримайте підказку про свій звичний сценарій</span></li></ol>' +
+      '<p class="muted">Це займе близько трьох хвилин. Досвід гри не потрібен.</p></div>';
+    setFoot('<button class="btn" data-a="start">Почати</button>');
+    top();
+  }
+
+  function pickDream() {
+    st.screen = 'dream';
+    setHead('<div class="brand">Шлях до мрії</div>');
+    main.innerHTML = '<div class="fade"><h2>Яка мрія зараз відгукується найбільше?</h2><p class="muted">Далі — 5 коротких життєвих ситуацій, а наприкінці підказка про ваш звичний сценарій.</p>' +
+      DREAMS.map(function (d) { return '<button class="opt" data-a="dream" data-id="' + d.id + '">' + d.t + '<small>' + d.d + '</small></button>'; }).join('') + '</div>';
+    setFoot('');
+    top();
+  }
+
+  function pickRole() {
+    st.screen = 'role';
+    main.innerHTML = '<div class="fade"><button class="link" data-a="back">← Обрати іншу мрію</button>' +
+      '<p class="muted">Ваша мрія: ' + st.dream.t + '</p><h2>З якої ролі дивимося на ситуації?</h2>' +
+      ROLES.map(function (r) { return '<button class="opt" data-a="role" data-id="' + r.id + '">' + r.t + '<small>' + r.d + '</small></button>'; }).join('') + '</div>';
+    top();
+  }
+
+  function situation() {
+    st.screen = 'game';
+    st.sel = null;
+    var s = st.plan[st.i];
+    setHead('<div class="row"><span>Крок ' + (st.i + 1) + ' з 5</span><span class="muted">' + st.dream.t.split(' ')[0] + '</span></div><div class="bar"><i style="width:' + (st.i * 20) + '%"></i></div>');
+    requestAnimationFrame(function () { var b = head.querySelector('.bar i'); if (b) b.style.width = ((st.i + 1) * 20) + '%'; });
+    main.innerHTML = '<div class="fade"><p class="muted">Ситуація ' + (st.i + 1) + '</p><h2>' + s.t + '</h2><p>' + s.p + '</p><p><b>' + s.q + '</b></p>' +
+      s.c.map(function (c, j) { return '<button class="opt" data-a="c" data-j="' + j + '">' + c.a + '</button>'; }).join('') + '<div id="res"></div></div>';
+    setFoot('<button class="btn" data-a="next" disabled>' + (st.i < 4 ? 'Далі' : 'Побачити підсумок') + '</button>');
+    top();
+  }
+
+  function choose(j) {
+    if (st.sel !== null) return;
+    st.sel = j;
+    var c = st.plan[st.i].c[j];
+    st.tally[c.k]++;
+    main.querySelectorAll('.opt').forEach(function (b, n) { b.classList.add(n === j ? 'sel' : 'dim'); });
+    var r = document.getElementById('res');
+    r.innerHTML = '<div class="card warm fade"><p><b>Що було далі</b></p><p>' + c.r + '</p></div>';
+    foot.querySelector('.btn').disabled = false;
+    r.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+
+  function result() {
+    st.screen = 'result';
+    var P = PAT[pick()];
+    var role = find(ROLES, st.role).t;
+    setHead('<div class="row"><span>Ваш підсумок</span></div><div class="bar"><i style="width:100%"></i></div>');
+    main.innerHTML = '<div class="fade"><p class="muted">Мрія: ' + st.dream.t + '<br>Роль: ' + role + '</p>' +
+      '<h1>Ваш звичний сценарій: «' + P.n + '»</h1><p>' + P.m + '</p>' +
+      '<div class="card"><p><b>Що в цьому вже добре</b></p><p>' + P.g + '</p></div>' +
+      '<div class="card warm"><p><b>М’яка підказка</b></p><p>' + P.h + '</p></div>' +
+      '<h2>Це лише поверхня</h2>' +
+      '<p>Коли ви все розумієте, але не виходить змінити — це не про силу волі. Це про звичку, яку найкраще видно збоку.</p><p>П’ять ситуацій показують звичку тільки зверху. У справжній грі, за столом або онлайн, разом із ведучою, можна безпечно пробувати нові рішення й бачити себе в динаміці.</p>' +
+      (CFG.advancedUrl ? '<div class="card"><p><b>Хочете складніше?</b></p><p>Є розширена версія гри: з кубиком, грошима, витратами та пасивним доходом. Вона довша й потребує більше уваги.</p><button class="btn ghost" data-a="adv">🎲 Спробувати складнішу версію</button></div>' : '') +
+      '<button class="link" data-a="again">Пройти ще раз</button></div>';
+    setFoot('');
+    top();
+  }
+
+  function showAdv(on) {
+    document.getElementById('simple').style.display = on ? 'none' : '';
+    document.getElementById('advanced').style.display = on ? '' : 'none';
+    document.body.classList.toggle('adv', on);
+    document.documentElement.classList.toggle('adv', on);
+    window.scrollTo(0, 0);
+  }
+
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-a]');
+    if (!b) return;
+    var a = b.getAttribute('data-a');
+    if (a === 'start') pickDream();
+    else if (a === 'dream') { st.dream = find(DREAMS, b.getAttribute('data-id')); pickRole(); }
+    else if (a === 'back') pickDream();
+    else if (a === 'role') { st.role = b.getAttribute('data-id'); resetRun(); situation(); }
+    else if (a === 'c') choose(+b.getAttribute('data-j'));
+    else if (a === 'next') { if (st.i < 4) { st.i++; situation(); } else result(); }
+    else if (a === 'again') { resetRun(); pickDream(); }
+    else if (a === 'adv') showAdv(true);
+    else if (a === 'simple') showAdv(false);
+  });
+
+  resetRun();
+  pickDream();
+})();
+</script>
+</body>
+</html>
